@@ -1,0 +1,41 @@
+{
+  "photos": 16,
+  "lined": [256, 256],
+  "found": [179, 192],
+  "clean": [64, 64],
+  "extra": [7, 256],
+  "shadow": [81, 83],
+  "kinds": [
+    {
+      "kind": "scratch",
+      "big": false,
+      "found": [28, 32]
+    },
+    {
+      "kind": "scratch",
+      "big": true,
+      "found": [27, 32]
+    },
+    {
+      "kind": "chip",
+      "big": false,
+      "found": [31, 32]
+    },
+    {
+      "kind": "chip",
+      "big": true,
+      "found": [32, 32]
+    },
+    {
+      "kind": "stain",
+      "big": false,
+      "found": [32, 32]
+    },
+    {
+      "kind": "stain",
+      "big": true,
+      "found": [29, 32]
+    }
+  ],
+  "plain": 31
+}
