@@ -6,7 +6,7 @@
 
 [![Test and publish](https://github.com/rbbtz/already-there/actions/workflows/deploy.yml/badge.svg)](https://github.com/rbbtz/already-there/actions/workflows/deploy.yml)
 
-![A cabinet framed by a checkered ruler, with two new marks boxed in orange and the headline Found both marks](public/screenshot.png)
+![A cabinet framed by a checkered ruler, with two new marks boxed in coral and the headline Found both marks](public/screenshot.png)
 
 ## The problem
 
@@ -52,7 +52,9 @@ A plain pixel by pixel comparison of the same pairs would have flagged 31% of th
 
 ## How the design works
 
-Conservators and investigators photograph a checkered ruler beside an object to prove its size. That ruler frames the photo here. Orange appears only where the software is pointing at something or where you act.
+Conservators and investigators photograph a checkered ruler beside an object to prove its size. That ruler frames the photo here. Coral appears only where the software is pointing at something or where you act.
+
+The colors come from one set in _A Dictionary of Color Combinations_, which Sanzo Wada began in the 1930s. Every project of mine uses the same set.
 
 ## How it works
 

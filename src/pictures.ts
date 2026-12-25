@@ -50,7 +50,7 @@ export function sheet(title: string, before: Picture, after: Picture, rows: { ma
   };
   g.fillStyle = "#fff";
   g.fillRect(0, 0, W, H);
-  g.fillStyle = "#000";
+  g.fillStyle = "#253122";
   font(44);
   g.fillText(title, M, M + 40);
   const top = M + 90;
@@ -63,12 +63,12 @@ export function sheet(title: string, before: Picture, after: Picture, rows: { ma
   rows.forEach(({ mark: m }, i) => {
     const q = around(m, before);
     for (const x of [M, M * 2 + half]) {
-      g.strokeStyle = "#ff4a00";
+      g.strokeStyle = "#f48067";
       g.lineWidth = 4;
       g.strokeRect(x + q.x * k, top + q.y * k, q.s * k, q.s * k);
-      g.fillStyle = "#ff4a00";
+      g.fillStyle = "#f48067";
       g.fillRect(x + q.x * k, top + q.y * k - 30, 30, 30);
-      g.fillStyle = "#000";
+      g.fillStyle = "#253122";
       font(20);
       g.fillText(String(i + 1), x + q.x * k + 9, top + q.y * k - 8);
     }
@@ -78,7 +78,7 @@ export function sheet(title: string, before: Picture, after: Picture, rows: { ma
     const q = around(m, before);
     g.drawImage(a, q.x, q.y, q.s, q.s, M, y, cell, cell);
     g.drawImage(b, q.x, q.y, q.s, q.s, M + cell + 12, y, cell, cell);
-    g.fillStyle = "#000";
+    g.fillStyle = "#253122";
     font(40);
     g.fillText(`Mark ${i + 1}`, M + cell * 2 + 50, y + 44);
     font(26, 500);

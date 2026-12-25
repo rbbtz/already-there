@@ -13,10 +13,10 @@
   size-adjust: 97%;
 }
 :root {
-  --ink: #000;
-  --ground: #fff;
-  --hot: #ff4a00;
-  --card: #c9ced1;
+  --ink: #253122;
+  --ground: #f5ecc2;
+  --hot: #f48067;
+  --card: #a5c8d1;
   --rule: 26px;
 }
 * {
@@ -70,8 +70,8 @@ main {
   width: min(100%, calc((100vh - var(--rule)) * var(--ratio)));
   padding: var(--rule) 0 0 var(--rule);
   background:
-    repeating-linear-gradient(90deg, #000 0 10%, #fff 10% 20%) var(--rule) 0 / calc(100% - var(--rule)) var(--rule) no-repeat,
-    repeating-linear-gradient(#000 0 10%, #fff 10% 20%) 0 var(--rule) / var(--rule) calc(100% - var(--rule)) no-repeat,
+    repeating-linear-gradient(90deg, #253122 0 10%, #fff 10% 20%) var(--rule) 0 / calc(100% - var(--rule)) var(--rule) no-repeat,
+    repeating-linear-gradient(#253122 0 10%, #fff 10% 20%) 0 var(--rule) / var(--rule) calc(100% - var(--rule)) no-repeat,
     linear-gradient(var(--hot) 0 0) 0 0 / var(--rule) var(--rule) no-repeat;
   box-sizing: content-box;
   max-width: calc(100% - var(--rule));
@@ -153,14 +153,14 @@ main {
   height: 34px;
   border-radius: 50%;
   background: #fff;
-  border: 10px solid #000;
+  border: 10px solid #253122;
 }
 .wipe::-moz-range-thumb {
   width: 14px;
   height: 14px;
   border-radius: 50%;
   background: #fff;
-  border: 10px solid #000;
+  border: 10px solid #253122;
 }
 .wipe:focus-visible {
   outline-offset: -8px;
@@ -205,7 +205,7 @@ h1 {
 }
 button {
   background: #fff;
-  border: 3px solid #000;
+  border: 3px solid #253122;
   border-radius: 0;
   padding: 8px 14px;
   font-weight: 700;
@@ -215,7 +215,7 @@ button:hover:not(:disabled, [aria-pressed="true"]) {
   background: var(--card);
 }
 button[aria-pressed="true"] {
-  background: #000;
+  background: #253122;
   color: #fff;
 }
 button.main {
@@ -224,11 +224,11 @@ button.main {
   padding: 11px 20px;
 }
 button.main:hover:not(:disabled) {
-  background: #ff7a42;
+  background: #f8a591;
 }
 button:disabled {
-  color: #6b6b6b;
-  border-color: #a5a5a5;
+  color: #55604f;
+  border-color: #8b9484;
   cursor: default;
 }
 .check {
@@ -242,10 +242,10 @@ button:disabled {
   width: 26px;
   height: 26px;
   margin: 0;
-  border: 3px solid #000;
+  border: 3px solid #253122;
 }
 .check input:checked {
-  background: conic-gradient(#000 25%, #fff 0 50%, #000 0 75%, #fff 0) 0 0 / 100% 100%;
+  background: conic-gradient(#253122 25%, #fff 0 50%, #253122 0 75%, #fff 0) 0 0 / 100% 100%;
 }
 .file {
   display: grid;
@@ -255,7 +255,7 @@ button:disabled {
 }
 .file input {
   width: 100%;
-  border: 3px solid #000;
+  border: 3px solid #253122;
   padding: 8px;
   font-weight: 450;
 }
@@ -263,7 +263,7 @@ button:disabled {
   font: inherit;
   font-weight: 700;
   color: #fff;
-  background: #000;
+  background: #253122;
   border: 0;
   padding: 6px 12px;
   margin-right: 12px;
@@ -279,21 +279,21 @@ button:disabled {
   width: 100%;
   height: 28px;
   margin: 0;
-  background: linear-gradient(#000 0 0) center / 100% 4px no-repeat;
+  background: linear-gradient(#253122 0 0) center / 100% 4px no-repeat;
   cursor: pointer;
 }
 .slider input::-webkit-slider-thumb {
   appearance: none;
   width: 24px;
   height: 24px;
-  background: #000;
+  background: #253122;
 }
 .slider input::-moz-range-thumb {
   width: 24px;
   height: 24px;
   border: 0;
   border-radius: 0;
-  background: #000;
+  background: #253122;
 }
 .slider small {
   font-size: 16px;
@@ -360,7 +360,7 @@ h2 {
   font-size: 24px;
 }
 .score {
-  background: #000;
+  background: #253122;
   color: #fff;
 }
 .score table {
@@ -391,7 +391,7 @@ h2 {
   padding: 10px 14px;
   font-weight: 800;
   font-size: 22px;
-  color: #000;
+  color: #253122;
   background: linear-gradient(90deg, var(--hot) var(--v), #fff 0);
 }
 .score .fine {
@@ -405,7 +405,7 @@ h2 {
   margin-top: 36px;
 }
 .how li {
-  background: repeating-linear-gradient(90deg, #000 0 10%, #fff 10% 20%) 0 0 / 100% 12px no-repeat;
+  background: repeating-linear-gradient(90deg, #253122 0 10%, #fff 10% 20%) 0 0 / 100% 12px no-repeat;
   padding-top: 28px;
 }
 h3 {
